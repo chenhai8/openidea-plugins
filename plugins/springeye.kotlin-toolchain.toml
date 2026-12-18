@@ -1,0 +1,19 @@
+repository = "https://github.com/springeye/kotlin-toolchain"
+
+# 0.1.2 first marketplace release. Mirrors the editing experience of the
+# official JetBrains Kotlin Toolchain plugin on SDK 1.23: schema-driven YAML
+# completion/navigation/diagnostics for module.yaml & project.yaml, catalog
+# reference handling with Gradle alias folding, quick fixes (catalog <-> Maven
+# coordinate, template refactoring, apply-reference repair), inlay hints with
+# version-upgrade arrows, per-module run/test configurations with platform
+# icons, a Kotlin Modules tool window, and Kotlin Toolchain CLI command
+# integration. High-risk capability usage is documented in the README
+# Permissions section (process:powershell downloads the JetBrains Kotlin LSP
+# distribution on the user's behalf; no net: capability is declared).
+#
+# Built against the 1.23-era SDK rev so the component is accepted by the
+# latest stable IDE release (v0.1.60, plugin API 1.23.0).
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/springeye/kotlin-toolchain/releases/download/v0.1.2/springeye.kotlin-toolchain-0.1.2.oiplugin"
+sha256 = "d535636d1f4a727b36153dd64d5ed631ff393e525c173a65c3dd9e31ff215985"

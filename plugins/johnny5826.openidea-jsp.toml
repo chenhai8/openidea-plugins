@@ -1,0 +1,7 @@
+repository = "https://github.com/Johnny5826/openidea-jsp-plugin"
+suggest = ["pom.xml", "build.gradle", "build.gradle.kts", "settings.gradle", "settings.gradle.kts"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/Johnny5826/openidea-jsp-plugin/releases/download/v0.1.0/johnny5826.openidea-jsp-0.1.0.oiplugin"
+sha256 = "9e6ed7d43bbe9ab122acab8c9cc7f65d65da20c48f87988994825cd2a26fd8b4"
